@@ -1,0 +1,6 @@
+# General architecture
+
+
+
+# Database model
+
