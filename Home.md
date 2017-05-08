@@ -10,7 +10,7 @@ The code takes advantage of the [async/await syntax](https://developer.mozilla.o
 
 # Architecture layers
 
-[[images/layers.png]]
+[[images/layers-v2.png]]
 
 # Database model
 
