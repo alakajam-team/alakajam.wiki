@@ -6,7 +6,7 @@ The code takes advantage of the [async/await syntax](https://developer.mozilla.o
 
 # Sources documentation
 
-[JSDoc is available here](https://mkalam-alami.github.io/alakajam/) (still early and incomplete)
+[JSDoc is available here](https://alakajam-team.github.io/alakajam/) (still early and incomplete)
 
 # Architecture layers
 
