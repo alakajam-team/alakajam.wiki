@@ -17,3 +17,7 @@ The code takes advantage of the [async/await syntax](https://developer.mozilla.o
 Here's the general plan for the database model (subject to change!):
 
 [[images/model.png]]
+
+# Client side code
+
+We aim to support all ES5-compliant browsers (IE9 and up), see [caniuse.com](http://caniuse.com/#feat=es5). [Babel](https://babeljs.io/) is used to compile modern JavaScript (see the [env preset](https://babeljs.io/docs/plugins/preset-env)) into ES5, and [babel-polyfill](https://babeljs.io/docs/usage/polyfill) provides missing classes and prototype methods.
