@@ -21,3 +21,5 @@ Here's the general plan for the database model (subject to change!):
 # Client side code
 
 We aim to support all ES5-compliant browsers (IE9 and up), see [caniuse.com](http://caniuse.com/#feat=es5). [Babel](https://babeljs.io/) is used to compile modern JavaScript (see the [env preset](https://babeljs.io/docs/plugins/preset-env)) into ES5, and [babel-polyfill](https://babeljs.io/docs/usage/polyfill) provides missing classes and prototype methods.
+
+[Browserify](http://browserify.org/) is used to bundle all custom scripts (as opposed to third-party scripts) into a standalone UMD file. The entry point is `/client/site.js`, whose `exports` are made available on the global `window` object as `alakajam`.
