@@ -39,7 +39,8 @@ Then write your script, as a module that exports a single function which takes t
 
 module.exports = function foo (selector) {
   ...
-}```
+}
+```
 
 Finally, add it to `site.js`:
 
