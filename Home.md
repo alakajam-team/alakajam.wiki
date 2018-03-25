@@ -47,3 +47,5 @@ Finally, add it to `site.js`:
 ```js
   require('./bar/foo.js')('.js-foo')
 ```
+
+Do not use inline `<script>` elements. These scripts can't be processed by Babel, Uglify and ESLint, which makes them inefficient and prone to breakage. Any existing inline scripts are a **bad example**; cleaning these up is the subject of [#243](https://github.com/alakajam-team/alakajam/issues/243).
