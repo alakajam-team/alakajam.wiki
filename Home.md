@@ -26,26 +26,29 @@ We aim to support all ES5-compliant browsers (IE9 and up), see [caniuse.com](htt
 
 [Webpack](https://webpack.js.org/) is used to bundle all custom scripts (as opposed to third-party scripts) into a standalone file. The entry point is `/assets/js/site.js`.
 
-The general strategy of triggering JavaScript enhancements in a page is through classes (prefixed with `js-`) and `data-` attributes. For example, if you wanted to create a JavaScript component `foo`, you'd invoke it as follows:
+The general strategy of triggering JavaScript enhancements in a page is through classes (prefixed with `js-`), using `data-` attributes to pass additional parameters if necessary. For example, if you wanted to create a JavaScript component `foo`, you'd invoke it as follows:
 
 ```html
   <div class="js-foo" data-js-foo-param="{{ getFooParam }}"></div>
 ```
 
-Then write your script, as a module that exports a single function which takes the selector as a parameter:
+Then write your script, as a module that exports a single function:
 
 ```js
 /* eslint-env jquery */
 
-module.exports = function foo (selector) {
-  ...
+module.exports = function foo () {
+  $('.js-foo').each(function () {
+    const param = $(this).attr('data-js-foo-param')
+    ...
+  })
 }
 ```
 
 Finally, add it to `site.js`:
 
 ```js
-  require('./bar/foo.js')('.js-foo')
+  require('./bar/foo.js')()
 ```
 
-Do not use inline `<script>` elements. These scripts can't be processed by Babel, Uglify and ESLint, which makes them inefficient and prone to breakage. Any existing inline scripts are a **bad example**; cleaning these up is the subject of [#243](https://github.com/alakajam-team/alakajam/issues/243).
+Do not use inline `<script>` elements. These scripts can't be processed by Babel, Uglify and ESLint, which makes them inefficient, hard to maintain, and prone to breakage.
