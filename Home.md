@@ -4,7 +4,7 @@
 
 [Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md)  
 [Architecture & folders](./Architecture-&-folders)  
-[Databse model](./Database-model)  
+[Database model](./Database-model)  
 
 ## By topic
 
