@@ -6,7 +6,7 @@ Welcome to the *Alakajam* developer wiki!
 [Architecture & folders](./Architecture-&-folders)  
 [Databse model](./Database-model)  
 
-## Topics
+## By topic
 
 [Working with client-side JavaScript](Working-with-client-side-JavaScript)
 
