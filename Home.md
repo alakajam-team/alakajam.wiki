@@ -1,5 +1,8 @@
+Welcome to the *Alakajam* developer wiki!
+
 ## Overview
 
+[Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md)  
 [Architecture & folders](./Architecture-&-folders)  
 [Databse model](./Database-model)  
 
@@ -11,3 +14,5 @@
 
 [JavaScript reference](https://alakajam-team.github.io/alakajam)  
 [Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
+
+<img src="https://raw.githubusercontent.com/alakajam-team/alakajam/master/static/images/docs/code.png" width="200" />
