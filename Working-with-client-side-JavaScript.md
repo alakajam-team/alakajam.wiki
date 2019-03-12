@@ -6,7 +6,7 @@ We aim to support all ES5-compliant browsers (IE9 and up), see [caniuse.com](htt
 
 [Webpack](https://webpack.js.org/) is used to bundle all custom scripts (as opposed to third-party scripts) into a standalone file. The entry point is `/assets/js/site.js`.
 
-## Creating a new component
+## Component system
 
 The general strategy of triggering JavaScript enhancements in a page is through classes (prefixed with `js-`), using `data-` attributes to pass additional parameters if necessary. For example, if you wanted to create a JavaScript component `foo`, you'd invoke it as follows:
 
