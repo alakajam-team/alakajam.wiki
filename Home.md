@@ -5,12 +5,27 @@
 [💻 Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md#initial-setup)  
 [📁 Architecture & folders](./Architecture-&-folders)  
 [📚 Database model](./Database-model)  
-
-## By topic
-
-[▶️ Working with client-side JavaScript](Working-with-client-side-JavaScript)
+📃 Modern JavaScript cheat sheet  
+📃 Modern CSS cheat sheet  
 
 ## Generated documentation
 
 [📜 JavaScript reference](https://alakajam-team.github.io/alakajam)  
 [📚 Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
+
+## Server-side
+
+▶️ Working with models and services  
+▶️ Working with controllers  
+📃 Bookshelf/Knex cheat sheet  
+
+## Client-side
+
+▶️ Working with templates  
+[▶️ Working with client-side JavaScript](Working-with-client-side-JavaScript)  
+📃 Templating cheat sheet  
+
+## Advanced topics
+
+▶️ Migration system  
+▶️ JS/CSS build system  
