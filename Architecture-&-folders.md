@@ -1,8 +1,15 @@
 ## Summary
 
-This [NodeJS](https://nodejs.org/api/documentation.html) app is based on [Express](http://expressjs.com/en/4x/api.html), [Nunjucks](https://mozilla.github.io/nunjucks/templating.html) (server-side templates), and the full [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder) combo on top of a relational database (tested with SQLite & PostgreSQL). There's also [Winston](https://github.com/winstonjs/winston) for logging and [JSDoc](http://usejsdoc.org/) for documentation. Things are kept simple on the client-side, with mostly just [Bootstrap](http://getbootstrap.com/components/) (in [Bootflat](http://bootflat.github.io/documentation.html) flavour) and CSS enhanced by [CSSNext](http://cssnext.io/features/). [Webpack](https://webpack.js.org/) is set up to build the CSS & JS.
+Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation.html) server. If you have decent knowledge of JavaScript, you should be able to get started quickly. The main techs we use are:
 
-The code takes advantage of the [async/await syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) to make asynchronous code look cool, and in general follows the [Standard JS](http://standardjs.com/) style.
+* [Express](http://expressjs.com/en/4x/api.html) (web framework)
+* [Nunjucks](https://mozilla.github.io/nunjucks/templating.html) (server-side templates)
+* [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
+* [PostgreSQL](https://www.postgresql.org/) (database), although [SQLite](https://www.sqlite.org/index.html) is supported for development
+* [Bootstrap](http://getbootstrap.com/components/)/[Bootflat](http://bootflat.github.io/documentation.html) (UI)
+* [CSSNext](http://cssnext.io/features/) ("extended" CSS)
+
+The code takes advantage of the [async/await syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) to make asynchronous code look cool, and in general follows the [Standard JS](http://standardjs.com/) style. The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
 
 ## File structure
 
@@ -11,7 +18,7 @@ The code takes advantage of the [async/await syntax](https://developer.mozilla.o
 | Name | Description | See also |
 | ------ | ------- | ------ |
 | articles/ | List of articles to be displayed in the Docs section of the site. | |
-| assets/ | Custom CSS and JavaScript. All the CSS will be built automatically into a single file thanks to [PostCSS](https://postcss.org/), same with the JS thanks to [Webpack](https://webpack.js.org/). We can use most of the latest CSS/JS features we want thanks to [CSSNext](http://cssnext.io/features/) and Babel respectively. | |
+| assets/ | Custom CSS and JavaScript. All the CSS will be built automatically into a single file thanks to [PostCSS](https://postcss.org/), same with the JS thanks to [Webpack](https://webpack.js.org/). We can use most of the latest CSS/JS features we want thanks to [CSSNext](http://cssnext.io/features/) and Babel respectively. | [Working with client side JavaScript](Working-with-client-side-JavaScript) |
 | **controllers/** | Implements the routes (see `index.js`) and the handling of requests, using [Express](http://expressjs.com/en/4x/api.html). Data is passed to/retrieved from services, then we eventually choose a template to render. |  |
 | **core/** | Technical setup and various utilities central to the services, controllers & templates. |  |
 | githook/ | Run the `install` script inside to make sure the code style is always validated before you commit code. | | 
