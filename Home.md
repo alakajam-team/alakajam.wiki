@@ -13,8 +13,8 @@
 
 ## Server-side
 
-📘 Working with models and services  
 📘 Working with controllers  
+📘 Working with models and services  
 📃 Bookshelf/Knex cheat sheet  
 📃 Modern JavaScript cheat sheet  
 
