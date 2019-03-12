@@ -2,15 +2,15 @@
 
 ## Overview
 
-[Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md)  
-[Architecture & folders](./Architecture-&-folders)  
-[Database model](./Database-model)  
+[💻 Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md)  
+[📁 Architecture & folders](./Architecture-&-folders)  
+[📚 Database model](./Database-model)  
 
 ## By topic
 
-[Working with client-side JavaScript](Working-with-client-side-JavaScript)
+[▶️ Working with client-side JavaScript](Working-with-client-side-JavaScript)
 
 ## Generated documentation
 
-[JavaScript reference](https://alakajam-team.github.io/alakajam)  
-[Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
+[📜 JavaScript reference](https://alakajam-team.github.io/alakajam)  
+[📚 Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
