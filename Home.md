@@ -13,19 +13,19 @@
 
 ## Server-side
 
-▶️ Working with models and services  
-▶️ Working with controllers  
+📘 Working with models and services  
+📘 Working with controllers  
 📃 Bookshelf/Knex cheat sheet  
 📃 Modern JavaScript cheat sheet  
 
 ## Client-side
 
-▶️ Working with templates  
-[▶️ Working with client-side JavaScript](Working-with-client-side-JavaScript)  
+📘 Working with templates  
+[📘 Working with client-side JavaScript](Working-with-client-side-JavaScript)  
 📃 Templating cheat sheet  
 📃 Modern CSS cheat sheet  
 
 ## Advanced topics
 
-▶️ Migration system  
-▶️ JS/CSS build system  
+📘 Migration system  
+📘 JS/CSS build system  
