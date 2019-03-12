@@ -15,4 +15,5 @@ Welcome to the *Alakajam* developer wiki!
 [JavaScript reference](https://alakajam-team.github.io/alakajam)  
 [Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
 
+&nbsp;  
 <img src="https://raw.githubusercontent.com/alakajam-team/alakajam/master/static/images/docs/code.png" width="200" />
