@@ -51,18 +51,18 @@ The Bookshelf API masks a lot of non-exciting SQL stuff like:
 
 * Tables joins ;
 * Serialization/deserialization to the correct data types ;
-* Timestamp management (= marking the creation/update date of table rows in specific columns) ;
+* Timestamp management (= creation/update date of table rows) ;
 * Properly cascading deletions.
 
 All the magic is made possible by registering all the tables and their relations as Bookshelf "models", in the `core/models.js` file. Here is an example:
 
 ```
-module.exports.Comment = bookshelf.model('Comment', { // (1)
-  tableName: 'comment', // (2)
-  idAttribute: 'id', // (3)
-  hasTimestamps: true, // (4)
+module.exports.Comment = bookshelf.model('Comment', {  // (1)
+  tableName: 'comment',  // (2)
+  idAttribute: 'id',  // (3)
+  hasTimestamps: true,  // (4)
 
-  user: function () { // (5)
+  user: function () {  // (5)
     return this.belongsTo('User', 'user_id', 'id')
   }
 })
