@@ -56,7 +56,7 @@ The Bookshelf API masks a lot of non-exciting SQL stuff like:
 
 All the magic is made possible by registering all the tables and their relations as Bookshelf "models", in the `core/models.js` file. Here is an example:
 
-```
+```javascript
 module.exports.Comment = bookshelf.model('Comment', {  // (1)
   tableName: 'comment',  // (2)
   idAttribute: 'id',  // (3)
