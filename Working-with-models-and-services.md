@@ -44,6 +44,7 @@ let userName = user.get('name')
 
 > ℹ️ If you're comfortable with Promises, you might notice that `findCommentsByUser` does not actually require the `async` keyword. We still like to use it to make Promise-returning functions recognizable at a glance.
 
+If you need to split your function into several smaller ones, or simply want to share code inside a service, feel free to do so. The convention for internal functions is to prefix them with an underscore.
 
 ## Models
 
