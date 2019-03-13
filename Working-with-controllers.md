@@ -1,12 +1,14 @@
 Alakajam uses the [Express](http://expressjs.com/en/4x/api.html) web framework.
 
-## Routes and controllers
+## Routes
 
 The entry point of all routes is the `controllers/index.js` file. For instance, the following code registers the `maincontroller.events(req, res)` method to be called everytime a user reaches the `/event` URL:
 
 ```javascript
 router.all('/events', mainController.events)
 ```
+
+## Controllers
 
 When entering the `events(req, res)` method, we will have access to everything we need about:
 
@@ -26,7 +28,7 @@ myController(req, res) {
 
 Note that controllers are not meant to hold complicated algorithms nor database requests, instead delegating them to the services (see `services/` folder).
 
-## Middleware
+## Filter middlewares
 
 Before the web requests even reach your controller, the `res.locals` object is pre-filled with relevant variables according to the context. For instance, if the request comes from a logged user, `res.locals.user` is always set for you.
 
