@@ -15,6 +15,7 @@
 
 [📘 Working with controllers](Working-with-controllers)  
 📘 Working with models and services  
+📃 Request/Response cheat sheet  
 📃 Bookshelf/Knex cheat sheet  
 📃 Modern JavaScript cheat sheet  
 
@@ -22,7 +23,6 @@
 
 📘 Working with templates  
 [📘 Working with client-side JavaScript](Working-with-client-side-JavaScript)  
-📃 Request/Response cheat sheet  
 📃 Templating cheat sheet  
 📃 Modern CSS cheat sheet  
 
