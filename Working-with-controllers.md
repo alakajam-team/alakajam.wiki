@@ -11,11 +11,20 @@ router.all('/events', mainController.events)
 When entering the `events(req, res)` method, we will have access to everything we need about:
 
 * The request (`req`), in particular the query parameters (`req.query`) and form fields (`req.body`) ;
-* The response (`res`), mostly to trigger the rendering of a page `res.render(templateName, context)`. The template context can both be provided through that `render` method, and through the `res.locals` object.
+* The response (`res`), mostly to access context info (eg. `res.locals.user`, `res.locals.event`) and trigger the rendering of a page `res.render(templateName, context)`.
 
-Typically, a controller will read the parameters of the requests, call one or more services to process the data, then render a template or another. Ideally, controllers should not have complicated logic, delegating actual processing to the services instead. That's because the services are reusable and easier to test.
+Typically, a controller has the following structure:
 
-> Disclaimer: The current code is often far from ideal, with often complicated logic in the controllers.
+```
+myController(req, res) {
+  // Read the request parameters
+  // Make relevant security checks
+  // Call one or more services to gather/process data
+  // Render a page
+}
+```
+
+Note that controllers are not meant to hold complicated algorithms nor database requests, instead delegating them to the services (see `services/` folder).
 
 ## Middleware
 
