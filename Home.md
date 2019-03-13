@@ -22,6 +22,7 @@
 
 📘 Working with templates  
 [📘 Working with client-side JavaScript](Working-with-client-side-JavaScript)  
+📃 Request/Response cheat sheet  
 📃 Templating cheat sheet  
 📃 Modern CSS cheat sheet  
 
