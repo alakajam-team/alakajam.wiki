@@ -5,6 +5,7 @@
 [💻 Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md#initial-setup)  
 [📁 Architecture & folders](./Architecture-&-folders)  
 [📚 Database model](./Database-model)  
+🚀 Developer tools
 
 ## Generated documentation
 
