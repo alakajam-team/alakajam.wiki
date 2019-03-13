@@ -44,8 +44,8 @@ This special route means that `mainController.anyPageMiddleware(req, res, next)`
 
 ## Error handling
 
-If an error is thrown from your code, it will be caught appropriately and rendered as a 500 error page. You can also trigger error pages manually (eg. for "404 Not found" or "401 Forbidden" errors) by calling `res.errorPage(code, error)`* instead of `res.render()`.
+If an error is thrown from your code, it will be caught appropriately and rendered as a 500 error page. You can also trigger error pages manually (eg. for "404 Not found" or "401 Forbidden" errors) by calling `res.errorPage(code, error)`(\*) instead of `res.render()`.
 
 If you're curious, this is made possible by custom methods and a special error handling middleware set up in `core/middleware.js`.
 
-> \* `res.errorPage` is not standard Express code but a homemade extension.
+> (\*) `res.errorPage` is not standard Express code but a homemade extension.
