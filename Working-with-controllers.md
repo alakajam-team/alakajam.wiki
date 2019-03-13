@@ -21,6 +21,7 @@ Typically, a controller has the following structure:
 myController(req, res) {
   // Read the request parameters
   // Make relevant security checks
+  // Sanitize form data if needed (see core/forms.js)
   // Call one or more services to gather/process data
   // Render a page
 }
