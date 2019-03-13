@@ -40,7 +40,7 @@ router.use('*', mainController.anyPageMiddleware)
 
 This special route means that `mainController.anyPageMiddleware(req, res, next)` will be called for every single page request to the server. And that's where we set up data like `res.locals.user`.
 
-> ℹ️ You may notice that controllers and filters are both registered the same way. Technically, for Express, they both are *middleware*. The only difference is how `anyPageMiddleware` has `next` in its signature, meaning you can call `next()` from it to forward the request to other middleware. Controllers on the other hand never call `next()`, making them the final handlers for the requests.
+> ℹ️ You may notice that controllers and filters are both registered the same way. Technically, for Express, they are both *middleware*. The only difference is how `anyPageMiddleware` has `next` in its signature, meaning you can call `next()` from it to forward the request to any other middleware. Controllers on the other hand never call `next()`, making them the final handlers. Make sure in your controllers that all scenarios end with a `res.render` or `res.errorPage`, otherwise the request will hang forever.
 
 ## Error handling
 
