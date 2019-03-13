@@ -16,16 +16,16 @@
 [📘 Working with controllers](Working-with-controllers)  
 📘 Working with models and services  
 📘 Core utilities  
+📃 Modern JavaScript cheat sheet  
 📃 Request/Response cheat sheet  
 📃 Bookshelf/Knex cheat sheet  
-📃 Modern JavaScript cheat sheet  
 
 ## Client-side
 
 📘 Working with templates  
 [📘 Working with client-side JavaScript](Working-with-client-side-JavaScript)  
-📃 Templating cheat sheet  
 📃 Modern CSS cheat sheet  
+📃 Templating cheat sheet  
 
 ## Advanced topics
 
