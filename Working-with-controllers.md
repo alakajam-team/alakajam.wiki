@@ -2,7 +2,7 @@ Alakajam uses the [Express](http://expressjs.com/en/4x/api.html) web framework.
 
 ## Routes
 
-The entry point of all routes is the `controllers/index.js` file. For instance, the following code registers the `maincontroller.events(req, res)` method to be called everytime a user reaches the `/event` URL:
+The entry point of all routes is the `controllers/index.js` file. For instance, the following code registers the `maincontroller.events(req, res)` method to be called everytime a user reaches the `/events` URL:
 
 ```javascript
 router.all('/events', mainController.events)
