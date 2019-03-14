@@ -29,6 +29,8 @@ doStuff(a => {
 })
 doStuff(a => console.log(a))
 doStuff(() => console.log("hello world"))
+doStuff(() => 5) // returns 5
+doStuff(() => ({ a: 5 })) // returning an object requires parentheses
 
 function thisTest() {
   this.x = 5
