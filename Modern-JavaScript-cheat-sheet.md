@@ -62,10 +62,7 @@ let copy = { ...obj } // copy={ a: 1, b: 2, c: 3 }
 
 ## Promises
 
-### Destructuring
-
-
-#### Without `await/async`
+### Without `await/async`
 
 ```javascript
 async function A() { /* stuff returning promises */ }
@@ -90,7 +87,7 @@ function example() {
 
 ```
 
-#### With `await/async`
+### With `await/async`
 
 ```javascript
 async function A() { /* stuff returning promises */ }
