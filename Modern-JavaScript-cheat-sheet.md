@@ -108,13 +108,15 @@ async function example() {
   }
 }
 
-// Do C but without waiting for it to end. Here `c` will hold a Promise and not be usable in the template.
+// Do C but without waiting for it to end.
+// Here `c` will hold a Promise and not be usable in the template.
 async function example() {
   const c = C()
   render('page')
 }
 
-// A more complex scenario: we want to do A then B, but at the same time run C in parallel to gain time.
+// A more complex scenario: we want to do A then B,
+// but at the same time run C in parallel to gain time.
 // And we want to still gather the result of all three.
 async function example() {
   const context = {}
