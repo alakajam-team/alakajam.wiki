@@ -35,7 +35,7 @@ function thisTest() {
   const arrowFunction = () => {
     console.log(this.x)
   }
-  arrowFunction () // will print 5 because arrow functions do NOT have this
+  arrowFunction () // ⚠️ will print 5 because arrow functions do NOT bind `this`
 }
 ```
 
