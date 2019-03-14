@@ -119,15 +119,13 @@ async function example() {
 // but at the same time run C in parallel to gain time.
 // And we want to still gather the result of all three.
 async function example() {
-  const context = {}
   const aThenB = A().then(async function(a) {
-    context.a = a
-    context.b = await B(a)
+    return { a, b: await B(a) }
   })
-  let [ , c ] = await Promise.all([aThenB, C()])
+  let [ aAndB, c ] = await Promise.all([aThenB, C()])
 
   render('page', {
-    ...context,
+    ...aAndB,
     c
   })
 }
