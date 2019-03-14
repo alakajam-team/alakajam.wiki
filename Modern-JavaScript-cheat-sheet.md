@@ -19,8 +19,10 @@ function() {
 
 ```javascript
 let foo = { a: 1, b: 2, b: 3 }
-let bar = {
+let bar = { a } // no need to write "a: a"
+let copy = {
   a,
+  b,
   c
 }
 ```
