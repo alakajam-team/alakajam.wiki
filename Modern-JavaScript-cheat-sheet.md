@@ -35,7 +35,7 @@ function thisTest() {
   const arrowFunction = () => {
     console.log(this.x)
   }
-  arrowFunction () // ⚠️ will print 5 because arrow functions do NOT bind `this`
+  arrowFunction() // ⚠️ will print 5 because arrow functions do NOT bind `this`
 }
 ```
 
@@ -47,20 +47,21 @@ let obj = { a: 1, b: 2, c: 3 }
 
 let [ a, , c ] = arr // a=1, c=3
 let { a } = obj // a=5
+
 let copy = { ...obj } // copy={ a: 1, b: 2, c: 3 }
-
-
 ```
 
 ## Promises
 
 ### Without `await/async`
 
+We don't use this syntax a lot.
+
 ```javascript
 async function A() { /* stuff returning promises */ }
 async function B(resultOfA) { /* stuff returning promises */ }
 
-// Do A, wait for the result, then render the page.
+// Do A, wait for the result, then render the page. Handle errors
 function example() {
   A().then(a => {
     render('page', { a })
@@ -68,12 +69,15 @@ function example() {
 }
 
 // Do A then B, wait for both results, then render the page.
+// Handle errors.
 // This is getting not very readable.
 function example() {
   A().then(a => {
-    B(a).then(b => {
+    return B(a).then(b => {
       render('page', { a, b })
     })
+  }).catch(e => {
+    render('error', e)
   })
 }
 
@@ -93,10 +97,15 @@ async function example() {
 }
 
 // Do A then B, wait for both results, then render the page.
+// Much better than without async/await.
 async function example() {
-  const a = await A()
-  const b = await B()
-  render('page', { a, b })
+  try {
+    const a = await A()
+    const b = await B()
+    render('page', { a, b })
+  } catch (e) {
+    render('error', e)
+  }
 }
 
 // Do C but without waiting for it to end. Here `c` will hold a Promise and not be usable in the template.
