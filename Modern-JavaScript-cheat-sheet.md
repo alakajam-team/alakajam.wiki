@@ -3,16 +3,8 @@ Here are some non-obvious features we use widely in the code.
 ## Variable declarations
 
 ```javascript
-let x = 5 // `let` is "block-scoped" unlike `var` and thus more predictable, so we don't use `var`
+let x = 5 // `let` is "block-scoped" (unlike `var`) thus more predictable, we don't use `var`
 const y = 5 // `const` preferred for imports and other variables that won't change
-
-function() {
-  let x = 6
-  if (true) {
-    let x = 7
-  }
-  console.log(x) // 6, while `var` would have yielded 7
-}
 ```
 
 ## Quick object building
