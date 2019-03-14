@@ -55,7 +55,7 @@ let copy = { ...obj } // copy={ a: 1, b: 2, c: 3 }
 
 ### Without `await/async`
 
-We don't use this syntax a lot.
+We don't use this syntax a lot, but it's useful to still understand how Promises actually work. `await/async` is just pretty syntax for the exact same underlying API.
 
 ```javascript
 async function A() { /* stuff returning promises */ }
