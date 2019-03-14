@@ -61,7 +61,7 @@ We don't use this syntax a lot, but it's useful to still understand how Promises
 async function A() { /* stuff returning promises */ }
 async function B(resultOfA) { /* stuff returning promises */ }
 
-// Do A, wait for the result, then render the page. Handle errors
+// Do A, wait for the result, then render the page.
 function example() {
   A().then(a => {
     render('page', { a })
@@ -73,7 +73,7 @@ function example() {
 // This is getting not very readable.
 function example() {
   A().then(a => {
-    return B(a).then(b => {
+    return B(a).then(b => { // `return` needed to catch errors from B
       render('page', { a, b })
     })
   }).catch(e => {
@@ -124,7 +124,11 @@ async function example() {
     context.a = a
     context.b = await B(a)
   })
-  [ , context.c ] = await Promise.all([aThenB, C()])
-  render('page', context)
+  let [ , c ] = await Promise.all([aThenB, C()])
+
+  render('page', {
+    ...context,
+    c
+  })
 }
 ```
