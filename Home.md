@@ -1,3 +1,5 @@
+> :warning: The wiki is slightly outdated due to a recent language migration to TypeScript. This will be fixed ASAP.
+
 <img align="right" src="https://raw.githubusercontent.com/alakajam-team/alakajam/master/static/images/docs/code.png" width="200" /> Welcome to the *Alakajam* developer wiki! This documentation is being expanded through issue [#280](https://github.com/alakajam-team/alakajam/issues/280), any help to expand it is welcome.
 
 ## Overview
