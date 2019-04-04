@@ -71,6 +71,6 @@ module.exports.Comment = bookshelf.model('Comment', {  // (1)
 
 1. Expose Comment as a Bookshelf model to be used with `models.Comment`
 2. Configure the actual database table that this model actually binds to
-3. Configure the primary key of the table. Note that while there are more columns to this table, we don't need to mention them here. In the actual `[models.js](https://github.com/alakajam-team/alakajam/blob/master/core/models.js)` file you'll notice handy comments (also rendered as [this doc page](https://alakajam-team.github.io/alakajam/module-core_models.html)) that list the columns instead, to help developers.
+3. Configure the primary key of the table. Note that while there are more columns to this table, we don't need to mention them here. In the actual `[models.js](https://github.com/alakajam-team/alakajam/blob/master/core/models.js)` file you'll notice handy comments (also rendered as [this doc page](https://alakajam-team.github.io/alakajam/modules/_core_models_.html)) that list the columns instead, to help developers.
 4. Let Bookshelf manage timestamps through `created_at`/`updated_at` columns. You can read them, but you never need to write into them manually.
 5. Configure the `user` relation of the model, letting Bookshelf know which other model we link Comment to and through which foreign key.
