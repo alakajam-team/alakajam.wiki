@@ -12,7 +12,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 
 The code takes advantage of the [async/await syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) to make asynchronous code look cool. The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
 
-> *(\*)* You may find that we're not taking advantage of TypeScript that much in practice. That's because the project has been initially coded in JavaScript, then migrated to TS. We aim to improve that, step by step.
+> *(\*)* You may find that we're not taking advantage of TypeScript that much in practice. That's because the project has been initially coded in JavaScript, then migrated to TS. We aim to improve that little by little.
 
 ## File structure
 
