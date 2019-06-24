@@ -8,7 +8,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 * [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
 * [PostgreSQL](https://www.postgresql.org/) (database), although [SQLite](https://www.sqlite.org/index.html) is supported for development
 * [Bootstrap](http://getbootstrap.com/components/)/[Bootflat](http://bootflat.github.io/documentation.html) (UI)
-* [CSSNext](http://cssnext.io/features/) ("extended" CSS)
+* [SASS](https://sass-lang.com/) ("extended" CSS)
 
 The code takes advantage of the [async/await syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) to make asynchronous code look cool. The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
 
@@ -16,9 +16,9 @@ The code takes advantage of the [async/await syntax](https://developer.mozilla.o
 
 ## File structure
 
-![](https://raw.githubusercontent.com/wiki/alakajam-team/alakajam/images/layers-v3.png)
+> :warning: Wildly outdated since a June 2019 refactoring :warning:
 
-> NB. Unlike in the schema, the models are now in a single `core/models.js` file.
+![](https://raw.githubusercontent.com/wiki/alakajam-team/alakajam/images/layers-v3.png)
 
 | Name | Description | See also |
 | ------ | ------- | ------ |
