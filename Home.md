@@ -10,7 +10,7 @@
 ## Generated documentation
 
 [📜 TypeScript reference](https://alakajam-team.github.io/alakajam)  
-[📚 Database models reference](https://alakajam-team.github.io/alakajam/module-core_models.html)  
+[📚 Database models reference](https://alakajam-team.github.io/alakajam/modules/_core_models_.html)  
 
 ## Server-side
 
