@@ -1,4 +1,4 @@
-Here's the general plan for the database model. It is incomplete but can still give you an accurate vision of the general architecture of the database.
+You can find below an overview of the database model. Note that it is quite incomplete, the goal here is to give a general idea of the terms and general structure you will find throughout the code. Some important tables like `entry` or `event` have `entry_details` and `event_details` counterparts with additional data we only want to fetch in certain cases.
 
 ### See also: [database models reference](https://alakajam-team.github.io/alakajam/modules/_core_models_.html)
 
