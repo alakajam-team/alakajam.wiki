@@ -16,12 +16,12 @@
 [📘 Working with controllers](Working-with-controllers)  
 [📘 Working with models and services](Working-with-models-and-services)  
 [📘 Core utilities](Core-utilities)  
-[📃 Modern JavaScript cheat sheet](Modern-JavaScript-cheat-sheet)  
+[📃 Modern ECMAScript cheat sheet](Modern-ECMAScript-cheat-sheet)  
 
 ## Client-side
 
 📘 Working with templates  
-[📘 Working with client-side JavaScript](Working-with-client-side-JavaScript)  
+[📘 Working with client-side TypeScript](Working-with-client-side-TypeScript)  
 📘 Working with styles  
 
 ## Advanced topics
