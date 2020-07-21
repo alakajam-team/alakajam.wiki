@@ -33,4 +33,4 @@ import foo from "./bar/foo";
 foo();
 ```
 
-Avoid inline `<script>` elements as much as possible. These scripts can't be processed by Babel, Uglify and ESLint, which makes them inefficient, hard to maintain, and prone to breakage.
+Avoid inline `<script>` elements as much as possible. These scripts can't be processed by Babel, which makes them inefficient, hard to maintain, and prone to breakage.
