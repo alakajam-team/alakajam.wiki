@@ -4,7 +4,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 
 * [TypeScript](https://www.typescriptlang.org/) (extension of the JavaScript language)
 * [Express](http://expressjs.com/en/4x/api.html) (web framework)
-* [JSX](https://reactjs.org/docs/introducing-jsx.html) (server-side templates), without React - instead we use a [small homemade library](https://www.npmjs.com/package/jsx-pistols)
+* [JSX](https://reactjs.org/docs/introducing-jsx.html) (server-side templates), without React - powered by Babel instead through a [small homemade library](https://www.npmjs.com/package/jsx-pistols)
   * [Nunjucks](https://mozilla.github.io/nunjucks/templating.html) was used before that, and there are still some leftovers from the migration
 * [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
   * [TypeORM](https://typeorm.io/) (ORM) as an early, progressive replacement to Bookshelf
