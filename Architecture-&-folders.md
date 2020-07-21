@@ -2,7 +2,7 @@
 
 Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation.html) server. If you have decent knowledge of modern JavaScript, you should be able to get started quickly. The main techs we use are:
 
-* [TypeScript](https://www.typescriptlang.org/) (extension of the JavaScript language) *(\*)*
+* [TypeScript](https://www.typescriptlang.org/) (extension of the JavaScript language)
 * [Express](http://expressjs.com/en/4x/api.html) (web framework)
 * [Nunjucks](https://mozilla.github.io/nunjucks/templating.html) (server-side templates)
 * [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
@@ -12,8 +12,6 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 * [SASS](https://sass-lang.com/) ("extended" CSS)
 
 The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
-
-> *(\*)* You may find that we're not taking advantage of TypeScript that much in practice, or inconsistently. That's because the project has been initially coded in JavaScript, then migrated. We aim to improve that little by little.
 
 ## File structure
 
