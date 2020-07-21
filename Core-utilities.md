@@ -1,4 +1,4 @@
-This page lists the main features and utilities you can find in the `core/` folder. They are used throughout the website so worth taking a moment to learn what's at your disposal.
+This page lists the main features and utilities you can find in the `core/` folder. They are used throughout the website so it might be worth taking a moment to learn what's at your disposal.
 
 ## Cache
 
