@@ -9,7 +9,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 * [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
   * [TypeORM](https://typeorm.io/) (ORM) as an early, progressive replacement to Bookshelf
 * [PostgreSQL](https://www.postgresql.org/) (database), although [SQLite](https://www.sqlite.org/index.html) is supported for development
-* [Bootstrap 3](http://getbootstrap.com/components/)/[Bootflat](http://bootflat.github.io/documentation.html) (UI)
+* [Bootstrap 4](http://getbootstrap.com) (UI)
 * [SASS](https://sass-lang.com/) ("extended" CSS)
 
 The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
