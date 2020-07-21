@@ -18,7 +18,7 @@ The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) OR
 
 ## File structure
 
-![](https://raw.githubusercontent.com/wiki/alakajam-team/alakajam/images/layers-v4.png)
+![](https://raw.githubusercontent.com/wiki/alakajam-team/alakajam/images/layers-v5.png)
 
 | Name | Description | See also |
 | ------ | ------- | ------ |
