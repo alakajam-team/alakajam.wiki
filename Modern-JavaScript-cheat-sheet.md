@@ -104,7 +104,7 @@ async function example() {
 async function example() {
   try {
     const a = await A()
-    const b = await B()
+    const b = await B(a)
     render('page', { a, b })
   } catch (e) {
     render('error', e)
