@@ -5,6 +5,7 @@
 [💻 Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md#initial-setup)  
 [📁 Architecture & folders](./Architecture-&-folders)  
 [📚 Database model](./Database-model)  
+[📃 Modern ECMAScript cheat sheet](Modern-ECMAScript-cheat-sheet)  
 
 ## Generated documentation
 
@@ -16,7 +17,6 @@
 [📘 Working with controllers](Working-with-controllers)  
 [📘 Working with models and services](Working-with-models-and-services)  
 [📘 Core utilities](Core-utilities)  
-[📃 Modern ECMAScript cheat sheet](Modern-ECMAScript-cheat-sheet)  
 
 ## Client-side
 
