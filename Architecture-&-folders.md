@@ -14,7 +14,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 
 The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
 
-> (\*) JSX templates are rendered instead thanks to Babel and Preact, through a [small homemade library](https://www.npmjs.com/package/jsx-pistols)
+> (\*) JSX templates are rendered thanks to Babel and Preact, through a [small homemade library](https://www.npmjs.com/package/jsx-pistols)
 
 ## File structure
 
