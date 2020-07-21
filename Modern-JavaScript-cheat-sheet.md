@@ -1,4 +1,4 @@
-Here are some non-obvious features we use widely in the code.
+Here are some modern language features we use widely in the code.
 
 ## Variable declarations
 
@@ -9,13 +9,16 @@ const y = 5 // `const` preferred for imports and other variables that won't chan
 
 ## Quick object building
 
-```javascript
-let foo = { a: 1, b: 2, b: 3 }
-let bar = { a } // no need to write "a: a"
-let copy = {
-  a,
-  b,
-  c
+```typescript
+const a = 1
+let abc = {
+  a, // ⚠️ no need to write "a: a"
+  b: 2,
+  c: 3
+}
+let abcd = {
+  ...abc, // ⚠️ this is called "spreading"
+  d: 4
 }
 ```
 
@@ -30,7 +33,7 @@ doStuff(a => {
 doStuff(a => console.log(a))
 doStuff(() => console.log("hello world"))
 doStuff(() => 5) // returns 5
-doStuff(() => ({ a: 5 })) // returning an object requires parentheses
+doStuff(() => ({ a: 5 })) // ⚠️ returning an object requires parentheses
 
 function thisTest() {
   this.x = 5
@@ -49,15 +52,13 @@ let obj = { a: 1, b: 2, c: 3 }
 
 let [ a, , c ] = arr // a=1, c=3
 let { a } = obj // a=5
-
-let copy = { ...obj } // copy={ a: 1, b: 2, c: 3 }
 ```
 
 ## Promises
 
 ### Without `await/async`
 
-We don't use this syntax a lot, but it's still useful to understand how Promises actually work. `await/async` is just pretty syntax for the exact same underlying API.
+We don't use this syntax a lot, but it's still useful to understand how Promises actually work. `await/async` is just pretty syntax for the actual Promises API.
 
 ```javascript
 async function A() { /* stuff returning promises */ }
