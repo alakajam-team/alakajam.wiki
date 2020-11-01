@@ -3,6 +3,7 @@
 ## Overview
 
 [💻 Initial setup (Readme)](https://github.com/alakajam-team/alakajam/blob/master/README.md#initial-setup)  
+[🧰 All npm commands](All npm commands)
 [📁 Architecture & folders](./Architecture-&-folders)  
 [📚 Database model](./Database-model)  
 [📃 Modern ECMAScript cheat sheet](Modern-ECMAScript-cheat-sheet)  
