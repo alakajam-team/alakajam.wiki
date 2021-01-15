@@ -1,6 +1,7 @@
 <img align="right" src="https://raw.githubusercontent.com/alakajam-team/alakajam/master/static/images/docs/code.png" width="200" /> Welcome to the *Alakajam* developer wiki! This documentation is being expanded through issue [#280](https://github.com/alakajam-team/alakajam/issues/280), any help to expand it is welcome.
 
 🗺️ **[Development roadmap](./Roadmap)**  
+🎁 **[Feature requests](./Feature requests)**
 
 ## Overview
 
