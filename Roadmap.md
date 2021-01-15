@@ -1,6 +1,12 @@
-## Features
+* Priority #1: Lower barrier to entry to join the site
+  * Open ID integration
+* Priority #2: Long-term project features
+  * Support for long-term projects
+  * Better blog posting experience
+  * Home page improvements
+  * Better exposure of blog posts
 
-* Lower barrier to entry to join the site (Open ID integration)
+Other notable efforts:
+
 * Polish streamer-related features
-* Long-term project features (including Better blog posting experience)
 * More accessible/automated event management (rework event preset system into schedulable "actions")
