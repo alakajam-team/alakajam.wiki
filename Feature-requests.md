@@ -13,6 +13,10 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 
 * [Soft deletion](https://github.com/alakajam-team/alakajam/issues/254)
 
+## Misc
+
+* [RSS feed of announcement posts](https://github.com/alakajam-team/alakajam/issues/457)
+
 ## Technical improvements
 
 * [Replace BookshelfJS with TypeORM](https://github.com/alakajam-team/alakajam/issues/606)
