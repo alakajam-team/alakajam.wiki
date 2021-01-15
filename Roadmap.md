@@ -8,5 +8,6 @@
 
 Other notable efforts:
 
+* Polish security and upload management
 * Polish streamer-related features
 * More accessible/automated event management (rework event preset system into schedulable "actions")
