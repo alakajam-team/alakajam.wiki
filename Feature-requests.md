@@ -2,6 +2,7 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 
 ## Event-related
 
+* [Event dashboard expansion](https://github.com/alakajam-team/alakajam/issues/526)
 * [Avatar frames as cosmetic awards](https://github.com/alakajam-team/alakajam/issues/588)
 
 ## Social
