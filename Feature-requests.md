@@ -5,11 +5,14 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 * [Event dashboard expansion](https://github.com/alakajam-team/alakajam/issues/526)
 * [Avatar frames as cosmetic awards](https://github.com/alakajam-team/alakajam/issues/588)
 * More theme voting gamification ([Alignment chart](https://github.com/alakajam-team/alakajam/issues/445))
+* [Blacklist of "obvious" themes](https://github.com/alakajam-team/alakajam/issues/302)
 
 ## Social
 
 * [Ability to follow users](https://github.com/alakajam-team/alakajam/issues/392)
 * [Private messaging](https://github.com/alakajam-team/alakajam/issues/138)
+* [User trophies/awards](https://github.com/alakajam-team/alakajam/issues/350)
+* [Featured entries on user profiles](https://github.com/alakajam-team/alakajam/issues/347)
 
 ## Administration
 
