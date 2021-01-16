@@ -4,8 +4,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 
 * [TypeScript](https://www.typescriptlang.org/) (extension of the JavaScript language)
 * [Express](http://expressjs.com/en/4x/api.html) (web framework)
-* [JSX](https://reactjs.org/docs/introducing-jsx.html) (server-side templates), without React (*)
-  * [Nunjucks](https://mozilla.github.io/nunjucks/templating.html) was used before that, and there are still some leftovers from the migration
+* [JSX](https://reactjs.org/docs/introducing-jsx.html) (for server-side templates), but *without React*
 * [Bookshelf](http://bookshelfjs.org/) (ORM) + [Knex](http://knexjs.org/) (SQL builder)
   * [TypeORM](https://typeorm.io/) (ORM) as an early, progressive replacement to Bookshelf
 * [PostgreSQL](https://www.postgresql.org/) (database), although [SQLite](https://www.sqlite.org/index.html) is supported for development
@@ -14,7 +13,7 @@ Alakajam is a website powered by a [NodeJS](https://nodejs.org/api/documentation
 
 The trickiest part of the sources is the [Bookshelf](http://bookshelfjs.org/) ORM: while it simplifies a lot how database queries are run, it can take some time to get used to.
 
-> (\*) JSX templates are rendered thanks to Babel and Preact, through a [small homemade library](https://www.npmjs.com/package/jsx-pistols)
+> 📜 **Alakajam! archeology facts**: The website was initially made in pure JavaScript, and used a different templating engine (Mozilla's Nunjucks). This explains some inconsistencies you may find in the code style/quality.
 
 ## File structure
 
