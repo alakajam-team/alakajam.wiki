@@ -8,11 +8,16 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 
 ## Social
 
+* [Ability to follow users](https://github.com/alakajam-team/alakajam/issues/392)
 * [Private messaging](https://github.com/alakajam-team/alakajam/issues/138)
 
 ## Administration
 
 * [Soft deletion](https://github.com/alakajam-team/alakajam/issues/254)
+
+## Gamedev tools
+
+* [Name generators & other little tools](https://github.com/alakajam-team/alakajam/issues/437)
 
 ## Misc
 
