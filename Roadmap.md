@@ -1,12 +1,12 @@
-## Priority #1: Lower barrier to entry to join the site
+We are using [Github Milestones](https://github.com/alakajam-team/alakajam/milestones) to put forward our current priorities.
 
-  * Open ID integration
+## Priority #1: [New visitors](https://github.com/alakajam-team/alakajam/milestone/15)
 
-## Priority #2: Long-term project features
-  * Support for long-term projects
-  * Better blog posting experience
-  * Better appearance of blog posts on home page
-  * Better exposure of blog posts
+Features and polish to improve the experience of new visitors, including people considering entering a future jam and people new to game jams in general.
+
+## Priority #2: [Long-term project features](https://github.com/alakajam-team/alakajam/milestone/16)
+
+Let like-minded developers stay in touch with each-others projects, with a pretty home page and devlog to share with followers. Support entering projects as jam entries.
 
 ## Other/future efforts
 
