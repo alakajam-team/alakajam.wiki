@@ -25,6 +25,7 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 
 ## Misc
 
+* [Discoverability of open-source games](https://github.com/alakajam-team/alakajam/issues/255)
 * [RSS feed of announcement posts](https://github.com/alakajam-team/alakajam/issues/457)
 * [iCalendar feed of events](https://github.com/alakajam-team/alakajam/issues/447)
 
