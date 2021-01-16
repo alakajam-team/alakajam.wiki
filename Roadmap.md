@@ -1,4 +1,4 @@
-We are using [Github Milestones](https://github.com/alakajam-team/alakajam/milestones) to put forward our current priorities.
+We are using [Github Milestones](https://github.com/alakajam-team/alakajam/milestones) to put forward our current major goals. The [High priority](https://github.com/alakajam-team/alakajam/issues?q=is%3Aissue+is%3Aopen+label%3A%22high+priority%22) tag also lists urgent individual tasks.
 
 ## Priority #1: [New visitors](https://github.com/alakajam-team/alakajam/milestone/15)
 
