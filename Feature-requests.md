@@ -13,6 +13,7 @@ This is a backlog of features that are deemed useful, and in some cases have bee
 * [Private messaging](https://github.com/alakajam-team/alakajam/issues/138)
 * [User trophies/awards](https://github.com/alakajam-team/alakajam/issues/350)
 * [Featured entries on user profiles](https://github.com/alakajam-team/alakajam/issues/347)
+* [List users who gemmed posts](https://github.com/alakajam-team/alakajam/issues/324)
 
 ## Administration
 
