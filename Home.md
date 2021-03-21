@@ -35,4 +35,3 @@
 📘 Migration system  
 📘 JS/CSS build system  
 🚀 Deployment   
-[Getting a YouTube API key](Getting-a-YouTube-API-key)
