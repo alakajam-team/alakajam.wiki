@@ -1,4 +1,17 @@
-We are using [Github Milestones](https://github.com/alakajam-team/alakajam/milestones) to put forward our current major goals. The [High priority](https://github.com/alakajam-team/alakajam/issues?q=is%3Aissue+is%3Aopen+label%3A%22high+priority%22) tag also lists urgent individual tasks.
+The [High priority](https://github.com/alakajam-team/alakajam/issues?q=is%3Aissue+is%3Aopen+label%3A%22high+priority%22) tag also lists urgent individual tasks.
+
+## 2025 thoughts
+
+* Design issues
+  * Make the pink accent color less prominent/more as an accent, eg. in the jumbo use a light + blurry bg instead of the big pink blocks ?
+  * Use a cooler font for titles
+  * Rework posts layout for a less blocky feel
+
+* Website activity
+  * Put Alakajam streamers forward as long as they've entered a jam or two (priority given to more jams entered?)
+
+
+## 2020 plans (on hold)
 
 ## Priority #1: [New visitors](https://github.com/alakajam-team/alakajam/milestone/15)
 
