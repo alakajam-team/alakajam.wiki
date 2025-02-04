@@ -6,6 +6,7 @@ The [High priority](https://github.com/alakajam-team/alakajam/issues?q=is%3Aissu
   * Make the pink accent color less prominent/more as an accent, eg. in the jumbo use a light + blurry bg instead of the big pink blocks ?
   * Use a cooler font for titles
   * Rework posts layout for a less blocky feel
+  * Finetune styling to feel less Bootsrap-ey
 
 * Website activity
   * Put Alakajam streamers forward as long as they've entered a jam or two (priority given to more jams entered?)
